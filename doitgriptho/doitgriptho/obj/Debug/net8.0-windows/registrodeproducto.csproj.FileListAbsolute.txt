@@ -1,0 +1,16 @@
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\registrodeproducto.csproj.GenerateResource.cache
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\registrodeproducto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\registrodeproducto.AssemblyInfoInputs.cache
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\registrodeproducto.AssemblyInfo.cs
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\registrodeproducto.csproj.CoreCompileInputs.cache
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\bin\Debug\net8.0-windows\registrodeproducto.exe
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\bin\Debug\net8.0-windows\registrodeproducto.deps.json
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\bin\Debug\net8.0-windows\registrodeproducto.runtimeconfig.json
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\bin\Debug\net8.0-windows\registrodeproducto.dll
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\bin\Debug\net8.0-windows\registrodeproducto.pdb
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\doitgriptho.Form1.resources
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\registrodeproducto.dll
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\refint\registrodeproducto.dll
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\registrodeproducto.pdb
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\registrodeproducto.genruntimeconfig.cache
+C:\Users\carlj\source\repos\doitgriptho\doitgriptho\obj\Debug\net8.0-windows\ref\registrodeproducto.dll
